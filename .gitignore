@@ -1,0 +1,8 @@
+vendor/
+.env
+*.log
+.DS_Store
+.idea/
+.vscode/
+diagnostico.txt
+Thumbs.db
